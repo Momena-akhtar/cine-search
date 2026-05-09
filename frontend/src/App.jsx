@@ -52,21 +52,6 @@ function App() {
           <Sidebar />
           
           <div className="flex-grow flex flex-col min-w-0">
-            {/* Sorting & Quick Options */}
-            <div className="flex flex-wrap items-center gap-4 mb-8">
-              <div className="flex gap-2">
-                <button className="px-4 py-2 rounded-xl bg-slate-800 text-slate-200 text-sm font-medium border border-slate-700 hover:border-primary-500 transition-all">
-                  Trending
-                </button>
-                <button className="px-4 py-2 rounded-xl bg-slate-800 text-slate-200 text-sm font-medium border border-slate-700 hover:border-primary-500 transition-all">
-                  Top Rated
-                </button>
-                <button className="px-4 py-2 rounded-xl bg-slate-800 text-slate-200 text-sm font-medium border border-slate-700 hover:border-primary-500 transition-all">
-                  New Releases
-                </button>
-              </div>
-            </div>
-
             <MovieGrid />
             <Pagination />
           </div>
